@@ -195,14 +195,35 @@ if __name__ == "__main__":
 
 # problem nine
 # Given a list, print all elements that appear more than once in the list.
+""" 
 def print_duplicates(list):
     dup = []
     for i in list:
         if list.count(i) > 1 and i not in dup:
             print(i)
 
+        
+
 
 
 list = [1,22,33,44,44,44,55,66,55]
 print_duplicates(list)
-   
+   """
+
+# problem ten
+# Ask the user for a string and print:
+#  The count of unique characters
+def print_unique(user_input):
+    uniq = []
+    for i in user_input :
+        if i not in uniq:
+           uniq.append(i)
+
+    print(uniq)
+    print(len(uniq))       
+
+if __name__ == "__main__":
+    user_input= str(input("enter string (to count and print unique character )"))
+    print_unique(user_input)
+
+
