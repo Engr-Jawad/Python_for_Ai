@@ -20,5 +20,27 @@ for char in strr:
 print("reverse string : ",rev)
 """
 
+# palindrome 
+"""
+rev =""
+for char in strr:
+    rev = char + rev
+if rev == strr:
+    print("string is palindrome")
+else:
+    print("string is not palindrome ")
+    """
 
+
+# checking the whole sentece that it is palindrome or not 
+rev = ""
+strr = strr.lower().replace(" ", "")
+
+for char in strr:
+    rev = char + rev
+
+if rev == strr:
+    print("The whole sentence is palindrome.")
+else:
+    print("The whole sentence is not palindrome.")
 
